@@ -62,65 +62,67 @@ The six official exam domains, in the order I'm tackling them, weighted by Cisco
 
 Every lab gets its own numbered folder (`lab01/`, `lab02/`, ...) regardless of which domain it belongs to — this list will keep growing as new labs get added.
 
+> **How to fill this in:** once a lab has its own repo/folder, replace the blank in that row's **Lab Name / Link** column with `[Your Lab Title](link-to-repo-or-folder)`. Leave it as `—` until then so it's obvious what's still open.
+
 ### Network Fundamentals
-| Lab | Topic / Protocol |
-|---|---|
-| lab01 | IP addressing & subnetting (IPv4) |
-| lab02 | IPv6 addressing fundamentals |
-| lab03 | Cabling, duplex & interface troubleshooting |
-| lab04 | Switching concepts (MAC table, collision/broadcast domains) |
-| lab05 | TCP vs UDP, basic traffic capture (Wireshark) |
+| Lab | Topic / Protocol | Lab Name / Link |
+|---|---|---|
+| lab01 | IP addressing & subnetting (IPv4) | — |
+| lab02 | IPv6 addressing fundamentals | — |
+| lab03 | Cabling, duplex & interface troubleshooting | — |
+| lab04 | Switching concepts (MAC table, collision/broadcast domains) | — |
+| lab05 | TCP vs UDP, basic traffic capture (Wireshark) | — |
 
 ### Network Access
-| Lab | Topic / Protocol |
-|---|---|
-| lab06 | VLANs & VLAN trunking (802.1Q) |
-| lab07 | Inter-VLAN routing — Router-on-a-Stick |
-| lab08 | Inter-VLAN routing — Layer 3 switch (SVI) |
-| lab09 | Spanning Tree Protocol (STP) |
-| lab10 | Rapid PVST+ / RSTP |
-| lab11 | EtherChannel — LACP & PAgP |
-| lab12 | Port Security |
-| lab13 | Wireless basics — WLC, SSID, WPA2 |
+| Lab | Topic / Protocol | Lab Name / Link |
+|---|---|---|
+| lab06 | VLANs & VLAN trunking (802.1Q) | — |
+| lab07 | Inter-VLAN routing — Router-on-a-Stick | — |
+| lab08 | Inter-VLAN routing — Layer 3 switch (SVI) | — |
+| lab09 | Spanning Tree Protocol (STP) | — |
+| lab10 | Rapid PVST+ / RSTP | — |
+| lab11 | EtherChannel — LACP & PAgP | — |
+| lab12 | Port Security | — |
+| lab13 | Wireless basics — WLC, SSID, WPA2 | — |
 
 ### IP Connectivity
-| Lab | Topic / Protocol |
-|---|---|
-| lab14 | Static routing |
-| lab15 | Default routing & floating static routes |
-| lab16 | RIP (legacy, for exam familiarity) |
-| lab17 | OSPF — single area |
-| lab18 | OSPF — multi-area |
-| lab19 | EIGRP |
-| lab20 | First Hop Redundancy — HSRP / VRRP / GLBP |
+| Lab | Topic / Protocol | Lab Name / Link |
+|---|---|---|
+| lab14 | Static routing | — |
+| lab15 | Default routing & floating static routes | — |
+| lab16 | RIP (legacy, for exam familiarity) | — |
+| lab17 | OSPF — single area | — |
+| lab18 | OSPF — multi-area | — |
+| lab19 | EIGRP | — |
+| lab20 | First Hop Redundancy — HSRP / VRRP / GLBP | — |
 
 ### IP Services
-| Lab | Topic / Protocol |
-|---|---|
-| lab21 | DHCP (DORA process, relay/IP helper) |
-| lab22 | DHCPv6 / SLAAC |
-| lab23 | DNS |
-| lab24 | NAT / PAT |
-| lab25 | NTP |
-| lab26 | SNMP & Syslog |
-| lab27 | QoS basics (classification, marking) |
+| Lab | Topic / Protocol | Lab Name / Link |
+|---|---|---|
+| lab21 | DHCP (DORA process, relay/IP helper) | — |
+| lab22 | DHCPv6 / SLAAC | — |
+| lab23 | DNS | — |
+| lab24 | NAT / PAT | — |
+| lab25 | NTP | — |
+| lab26 | SNMP & Syslog | — |
+| lab27 | QoS basics (classification, marking) | — |
 
 ### Security Fundamentals
-| Lab | Topic / Protocol |
-|---|---|
-| lab28 | Standard & Extended ACLs |
-| lab29 | SSH / Telnet secure remote access |
-| lab30 | AAA — RADIUS & TACACS+ |
-| lab31 | Site-to-site VPN (IPsec) |
-| lab32 | GRE tunneling |
+| Lab | Topic / Protocol | Lab Name / Link |
+|---|---|---|
+| lab28 | Standard & Extended ACLs | — |
+| lab29 | SSH / Telnet secure remote access | — |
+| lab30 | AAA — RADIUS & TACACS+ | — |
+| lab31 | Site-to-site VPN (IPsec) | — |
+| lab32 | GRE tunneling | — |
 
 ### Automation & Programmability
-| Lab | Topic / Protocol |
-|---|---|
-| lab33 | Network automation with Python (Netmiko) |
-| lab34 | Ansible for network config management |
-| lab35 | REST APIs / RESTCONF / NETCONF |
-| lab36 | SDN concepts (Cisco DNA Center / APIC-EM overview) |
+| Lab | Topic / Protocol | Lab Name / Link |
+|---|---|---|
+| lab33 | Network automation with Python (Netmiko) | — |
+| lab34 | Ansible for network config management | — |
+| lab35 | REST APIs / RESTCONF / NETCONF | — |
+| lab36 | SDN concepts (Cisco DNA Center / APIC-EM overview) | — |
 
 > More labs get appended to the bottom of each section as I go — numbering stays sequential across the whole repo, not per domain.
 
@@ -156,6 +158,13 @@ CCNA-Learning-Path/
 ├── ...
 ├── lab36/            ← SDN concepts (Cisco DNA Center / APIC-EM overview)
 └── (more labs appended as I progress)
+```
+
+---
+
+📡 Personal study repo · Cisco 200-301 CCNA · not affiliated with Cisco Systems
+Maintained by **A-straya**
+
 ```
 
 ---
