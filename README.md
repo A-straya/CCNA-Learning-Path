@@ -1,148 +1,167 @@
+[![CCNA Learning Path](assets/banner.svg)](assets/banner.svg)
 
-<div align="center">
+![status](https://img.shields.io/badge/STATUS-IN%20PROGRESS-00ffb0?style=for-the-badge&labelColor=010b0e)
+![exam](https://img.shields.io/badge/EXAM-200--301-00e5ff?style=for-the-badge&labelColor=010b0e)
+![mode](https://img.shields.io/badge/MODE-FULL%20SEND-0078d4?style=for-the-badge&labelColor=010b0e)
+![platform](https://img.shields.io/badge/LABS-Packet%20Tracer%20%2B%20GNS3-ffb703?style=for-the-badge&labelColor=010b0e)
+![operator](https://img.shields.io/badge/OPERATOR-A--straya-00ffb0?style=for-the-badge&labelColor=010b0e)
 
-# CCNA Learning Path
+### `root@study:~# ./roadmap.sh --exam=200-301 --mode=full-send`
 
-### My complete hands-on Cisco Networking journey
+*Personal study notes, labs, and configs for the Cisco Certified Network Associate (200-301) exam — one domain at a time, fully documented as I go.*
 
-<img src="https://img.shields.io/badge/Cisco-Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white">
-<img src="https://img.shields.io/badge/Certification-CCNA-blue?style=for-the-badge">
-<img src="https://img.shields.io/badge/Labs-36-success?style=for-the-badge">
-<img src="https://img.shields.io/badge/Status-In%20Progress-orange?style=for-the-badge">
-
-*"Learning networking by building real labs, not just reading theory."*
-
-</div>
-
----
-
-#  About
-
-Welcome to my **CCNA Learning Path**.
-
-This repository is the central hub for my Cisco networking journey. It organizes all of my CCNA labs, from basic router configuration to enterprise network design, while documenting my progress through practical, hands-on experience.
-
-Each lab includes:
-
--  Professional documentation
--  Cisco Packet Tracer topology
--  Complete router & switch configurations
--  Verification screenshots
--  Testing and troubleshooting
-
----
-
-#  Learning Objectives
-
-- Build a strong networking foundation
-- Develop enterprise-level Cisco skills
-- Practice real-world troubleshooting
-- Prepare for the Cisco CCNA certification
-- Create a professional networking portfolio
-
----
-## CLASS TP 
-
-| Status | Lab | Repository |
-|:------:|-----|------------|
-|  | Class Lab – Etherchannel | [Open](https://github.com/A-straya/classTP-EtherChannel) |
-|  | Class Lab – RapidPVST-PORTFAST-BPDU | [Open](https://github.com/A-straya/ClassTP-RapidPVST-PORTFAST-BPDU) |
-|  | Class Lab –  VLAN-VTP-DHCP-TRUNKING| [Open](https://github.com/A-straya/ClassTP-vlan-vtp-dhcp-lab) |
-|  | Class Lab – InterVLAN-Routing | [Open](https://github.com/A-straya/CCNA-Lab-04-InterVLAN-Routing) |
-|  | Class Lab  – DHCP Configuration | [Open](https://github.com/A-straya/CCNA-Lab-05-DHCP) |
-|  | Class Lab  – ACL-standard-extended | [Open](https://github.com/A-straya/classTP-ACLs) |
-
----
-#  Learning Roadmap
-
-## 🟢 Beginner
-
-| Status | Lab | Repository |
-|:------:|-----|------------|
-|  | Lab 01 – Basic Router & Switch Configuration | [Open](https://github.com/A-straya/CCNA-Lab-01-Basic-Network) |
-|  | Lab 02 – Vlans | [Open](https://github.com/A-straya/CCNA-Lab-02-VLANS) |
-|  | Lab 03 –  Trunking | [Open](https://github.com/A-straya/CCNA-Lab-03-Trunking) |
-|  | Lab 04 – InterVLAN-Routing | [Open](https://github.com/A-straya/CCNA-Lab-04-InterVLAN-Routing) |
-|  | Lab 05 – DHCP Configuration | [Open](https://github.com/A-straya/CCNA-Lab-05-DHCP) |
-
----
-
-## 🔵 Intermediate
-
-| Status | Lab | Repository |
-|:------:|-----|------------|
-|  | Lab 06 – Enterprise OSPF Multi Area | [Open](https://github.com/A-straya/CCNA-Lab-06-OSPF-MultiArea) |
-|  | Lab 07 – Standard & Extended ACLs | [Open](https://github.com/A-straya/Lab-07-Standard-Extended-ACLs) |
-|  | Lab 08 – NAT & PAT | [Open](https://github.com/A-straya/CCNA-NAT-PAT) |
-|  | Lab 09 – SSH Secure Remote Management | [Open](https://github.com/A-straya/CCNA-Lab-09-SSH-Secure-Remote-Management) |
-|  | Lab 10 – EtherChannel Configuration | [Open](https://github.com/A-straya/CCNA-Lab-10-EtherChannel-Configuration) |
-|  | Lab 11 – HSRP High Availability | [Open](https://github.com/A-straya/CCNA-Lab-11-HSRP-High-Availability) |
-|  | Lab 12 – IPv6 Routing | [Open](https://github.com/A-straya/CCNA-Lab-12-IPv6-Routing) |
-|  | Lab 13 – STP & RSTP | [Open](https://github.com/A-straya/CCNA-Lab-13-Spanning-Tree-Protocol-STP-and-RSTP) |
-|  | Lab 14 – WAN Connectivity | [Open](https://github.com/A-straya/CCNA-Lab-14-WAN-Connectivity) |
-|  | Lab 15 – Enterprise Campus Network | [Open](https://github.com/A-straya/CCNA-Lab-15-Enterprise-Campus-Network) |
-
----
-
-## 🔴 Advanced
-
-| Status | Lab | Repository |
-|:------:|-----|------------|
-|  | Lab 16 – OSPF Multi-Area Routing | [Open](https://github.com/A-straya/CCNA-Lab-16-OSPF-Multi-Area-Routing) |
-|  | Lab 17 – OSPF Authentication | [Open](https://github.com/A-straya/CCNA-Lab-17-OSPF-Authentication) |
-|  | Lab 18 – Route Redistribution | [Open](https://github.com/A-straya/CCNA-Lab-18-Route-Redistribution) |
-|  | Lab 19 – Static & Default Routing | [Open](https://github.com/A-straya/CCNA-Lab-19-Static-and-Default-Routing) |
-|  | Lab 20 – GRE Tunnel Configuration | [Open](https://github.com/A-straya/CCNA-Lab-20-GRE-Tunnel-Configuration) |
-|  | Lab 21 – VPN Fundamentals | [Open](https://github.com/A-straya/CCNA-Lab-21-VPN-Fundamentals) |
-|  | Lab 22 – Network Redundancy | [Open](https://github.com/A-straya/CCNA-Lab-22-Network-Redundancy) |
-|  | Lab 23 – Port Security | [Open](https://github.com/A-straya/CCNA-Lab-23-Port-Security) |
-|  | Lab 24 – DHCP Snooping | [Open](https://github.com/A-straya/CCNA-Lab-24-DHCP-Snooping) |
-|  | Lab 25 – Dynamic ARP Inspection | [Open](https://github.com/A-straya/CCNA-Lab-25-Dynamic-ARP-Inspection) |
-|  | Lab 26 – BPDU Guard & Root Guard | [Open](https://github.com/A-straya/CCNA-Lab-26-BPDU-Guard-and-Root-Guard) |
-|  | Lab 27 – AAA Authentication | [Open](https://github.com/A-straya/CCNA-Lab-27-AAA-Authentication) |
-|  | Lab 28 – Syslog & NTP | [Open](https://github.com/A-straya/CCNA-Lab-28-Syslog-and-NTP) |
-|  | Lab 29 – Network Monitoring & Troubleshooting | [Open](https://github.com/A-straya/CCNA-Lab-29-Network-Monitoring-and-Troubleshooting) |
-|  | Lab 30 – Enterprise Security Infrastructure | [Open](https://github.com/A-straya/CCNA-Lab-30-Enterprise-Security-Infrastructure) |
-|  | Lab 31 – Enterprise Office Network | [Open](https://github.com/A-straya/CCNA-Lab-31-Enterprise-Office-Network) |
-|  | Lab 32 – Hospital Network Infrastructure | [Open](https://github.com/A-straya/CCNA-Lab-32-Hospital-Network-Infrastructure) |
-|  | Lab 33 – University Campus Network | [Open](https://github.com/A-straya/CCNA-Lab-33-University-Campus-Network) |
-|  | Lab 34 – Bank Network Design | [Open](https://github.com/A-straya/CCNA-Lab-34-Bank-Network-Design) |
-|  | Lab 35 – Small Data Center Network | [Open](https://github.com/A-straya/CCNA-Lab-35-Small-Data-Center-Network) |
-|  | Lab 36 – Basic ISP Core Network | [Open](https://github.com/A-straya/CCNA-Lab-36-Basic-ISP-Core-Network) |
-
----
-
-#  Technologies
-
-- Cisco IOS
-- Cisco Packet Tracer
-- IPv4 / IPv6
-- Routing & Switching
-- OSPF
-- VLANs
-- ACLs
-- NAT / PAT
-- SSH
-- STP
-- DHCP
-- Enterprise Networking
-
----
-
-#  Progress
-
-```text
-□□□□□□□□□□□□□□ 6 / 36 Labs Completed
+```
++ [BOOT]    Network Fundamentals ...................... IN PROGRESS
++ [BOOT]    Network Access ............................ QUEUED
++ [BOOT]    IP Connectivity .......................... QUEUED
++ [BOOT]    IP Services ............................... QUEUED
++ [BOOT]    Security Fundamentals .................... QUEUED
++ [BOOT]    Automation & Programmability .............. QUEUED
+! [NOTE]    Not affiliated with or endorsed by Cisco Systems
 ```
 
-Update the progress bar as you complete each lab.
+---
+
+## `0x00` — Briefing
+
+This repo is my working notes and lab repository while studying for the **CCNA 200-301** exam. Every domain gets its own folder with notes, Packet Tracer / GNS3 labs, config snippets, and a running checklist of what's actually done vs. still queued — no "I'll organize it later."
+
+| | |
+|---|---|
+| **Target certification** | Cisco Certified Network Associate — exam 200-301 |
+| **Study tools** | Cisco Packet Tracer, GNS3, personal notes |
+| **Structure** | One folder per exam domain, weighted by official exam blueprint |
+| **Goal** | Pass 200-301, with a public, reusable set of notes and labs |
 
 ---
 
-#  Final Goal
-Complete all 36 labs to build a strong networking portfolio that demonstrates practical Cisco skills through real-world scenarios, professional documentation, and enterprise-grade configurations.
+## `0x01` — Roadmap
+
+[![CCNA 200-301 roadmap](assets/roadmap.svg)](assets/roadmap.svg)
+
+The six official exam domains, in the order I'm tackling them, weighted by Cisco's published exam blueprint.
 
 ---
+
+## `0x02` — Domain Progress Tracker
+
+| Domain | Weight | Status | Covers labs |
+|---|---|---|---|
+| 1. Network Fundamentals | 20% | 🟡 In Progress | lab01 – lab05 |
+| 2. Network Access | 20% | ⚪ Queued | lab06 – lab13 |
+| 3. IP Connectivity | 25% | ⚪ Queued | lab14 – lab20 |
+| 4. IP Services | 10% | ⚪ Queued | lab21 – lab27 |
+| 5. Security Fundamentals | 15% | ⚪ Queued | lab28 – lab32 |
+| 6. Automation & Programmability | 10% | ⚪ Queued | lab33 – lab36 |
+
+> Legend: 🟢 Done &nbsp;·&nbsp; 🟡 In Progress &nbsp;·&nbsp; ⚪ Queued
+
+---
+
+## `0x03` — Full Lab Index (by protocol/technology)
+
+Every lab gets its own numbered folder (`lab01/`, `lab02/`, ...) regardless of which domain it belongs to — this list will keep growing as new labs get added.
+
+### Network Fundamentals
+| Lab | Topic / Protocol |
+|---|---|
+| lab01 | IP addressing & subnetting (IPv4) |
+| lab02 | IPv6 addressing fundamentals |
+| lab03 | Cabling, duplex & interface troubleshooting |
+| lab04 | Switching concepts (MAC table, collision/broadcast domains) |
+| lab05 | TCP vs UDP, basic traffic capture (Wireshark) |
+
+### Network Access
+| Lab | Topic / Protocol |
+|---|---|
+| lab06 | VLANs & VLAN trunking (802.1Q) |
+| lab07 | Inter-VLAN routing — Router-on-a-Stick |
+| lab08 | Inter-VLAN routing — Layer 3 switch (SVI) |
+| lab09 | Spanning Tree Protocol (STP) |
+| lab10 | Rapid PVST+ / RSTP |
+| lab11 | EtherChannel — LACP & PAgP |
+| lab12 | Port Security |
+| lab13 | Wireless basics — WLC, SSID, WPA2 |
+
+### IP Connectivity
+| Lab | Topic / Protocol |
+|---|---|
+| lab14 | Static routing |
+| lab15 | Default routing & floating static routes |
+| lab16 | RIP (legacy, for exam familiarity) |
+| lab17 | OSPF — single area |
+| lab18 | OSPF — multi-area |
+| lab19 | EIGRP |
+| lab20 | First Hop Redundancy — HSRP / VRRP / GLBP |
+
+### IP Services
+| Lab | Topic / Protocol |
+|---|---|
+| lab21 | DHCP (DORA process, relay/IP helper) |
+| lab22 | DHCPv6 / SLAAC |
+| lab23 | DNS |
+| lab24 | NAT / PAT |
+| lab25 | NTP |
+| lab26 | SNMP & Syslog |
+| lab27 | QoS basics (classification, marking) |
+
+### Security Fundamentals
+| Lab | Topic / Protocol |
+|---|---|
+| lab28 | Standard & Extended ACLs |
+| lab29 | SSH / Telnet secure remote access |
+| lab30 | AAA — RADIUS & TACACS+ |
+| lab31 | Site-to-site VPN (IPsec) |
+| lab32 | GRE tunneling |
+
+### Automation & Programmability
+| Lab | Topic / Protocol |
+|---|---|
+| lab33 | Network automation with Python (Netmiko) |
+| lab34 | Ansible for network config management |
+| lab35 | REST APIs / RESTCONF / NETCONF |
+| lab36 | SDN concepts (Cisco DNA Center / APIC-EM overview) |
+
+> More labs get appended to the bottom of each section as I go — numbering stays sequential across the whole repo, not per domain.
+
+---
+
+## `0x04` — What's Inside Each Lab Folder
+
+```
+labXX/
+├── notes.md              ← condensed theory notes, exam-focused
+├── topology.pkt / .gns3   ← Packet Tracer or GNS3 topology file
+├── configs/                ← saved running-configs from the lab
+└── cheatsheet.md            ← quick-reference commands for that protocol
+```
+
+---
+
+## `0x05` — Why This Repo Exists
+
+Most CCNA prep disappears into private notebooks and scattered PDFs. This repo keeps everything in one place, version-controlled, and public — partly so I can track my own progress honestly, and partly so the labs are reusable for anyone else working through the same material.
+
+---
+
+## `0x06` — Repo Structure
+
+```
+CCNA-Learning-Path/
+├── README.md
+├── assets/           ← banner.svg, roadmap.svg
+├── lab01/            ← IP addressing & subnetting
+├── lab02/            ← IPv6 addressing fundamentals
+├── lab03/            ← Cabling, duplex & interface troubleshooting
+├── ...
+├── lab36/            ← SDN concepts (Cisco DNA Center / APIC-EM overview)
+└── (more labs appended as I progress)
+```
+
+---
+
+📡 Personal study repo · Cisco 200-301 CCNA · not affiliated with Cisco Systems
+Maintained by **A-straya**
 
 <div align="center">
 
