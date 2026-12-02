@@ -35,7 +35,7 @@ The six official exam domains and their weighting on the 200-301 blueprint.
 ### Network Fundamentals
 | Lab | Topic / Protocol | Lab Name / Link |
 |---|---|---|
-| lab01 | IP addressing & subnetting (IPv4) | — |
+| lab01 | IP addressing & subnetting (IPv4) |![link](https://github.com/A-straya/CCNA-Lab-01-IPAdressing-SubnettingIPV4)|
 | lab02 | IPv6 addressing fundamentals | — |
 | lab03 | Cabling, duplex & interface troubleshooting | — |
 | lab04 | Switching concepts (MAC table, collision/broadcast domains) | — |
