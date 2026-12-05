@@ -1,5 +1,3 @@
-# CCNA Learning Path
-
 <p align="center">
   <img src="assets/banner.svg" alt="CCNA Learning Path Banner" width="100%" />
 </p>
