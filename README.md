@@ -1,314 +1,262 @@
+# CCNA Learning Path
 
----
- <div align="center">
+<p align="center">
+  <img src="assets/banner.svg" alt="CCNA Learning Path Banner" width="100%" />
+</p>
 
-# CCNA LEARNING PATH
+<p align="center">
+  <strong>A hands-on Cisco networking journey — from networking fundamentals to enterprise infrastructure.</strong>
+</p>
 
-### Cisco Networking · CCNA 200-301 · Enterprise Infrastructure
+<p align="center">
+  <a href="https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html">
+    <img src="https://img.shields.io/badge/Cisco-CCNA%20200--301-049FD9?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco CCNA 200-301" />
+  </a>
+  <img src="https://img.shields.io/badge/Status-In%20Progress-2563EB?style=for-the-badge" alt="In Progress" />
+  <img src="https://img.shields.io/badge/Labs-36-16A34A?style=for-the-badge" alt="36 Labs" />
+  <img src="https://img.shields.io/badge/Domains-6-7C3AED?style=for-the-badge" alt="6 Domains" />
+</p>
 
-**A hands-on journey from networking fundamentals to enterprise network engineering.**
-
-[![Cisco](https://img.shields.io/badge/Cisco-CCNA%20200--301-049FD9?style=flat-square&logo=cisco&logoColor=white)](https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html)
-[![Labs](https://img.shields.io/badge/Labs-36-1F6FEB?style=flat-square)](#-lab-index)
-[![Tools](https://img.shields.io/badge/Tools-Packet%20Tracer%20%7C%20GNS3-30363D?style=flat-square)](#-tools--technologies)
-[![Status](https://img.shields.io/badge/Status-Active-238636?style=flat-square)](#-learning-progress)
-
-[**Explore the Labs**](#-lab-index) · [**View the Roadmap**](#-learning-roadmap) · [**Enterprise Projects**](#-enterprise-projects)
-
-</div>
-
----
-
-## 01 — About the Project
-
-CCNA Learning Path is a structured, hands-on Cisco networking study repository documenting my progression through networking fundamentals, switching, routing, network services, security, and automation.
-
-The project combines certification-oriented learning with practical network engineering exercises. Each lab focuses on understanding a networking concept, implementing it in a simulated environment, verifying its behavior, and documenting the results.
-
-**The objective is not simply to memorize Cisco commands, but to understand how networks operate, how they are designed, and how to troubleshoot them.**
-
-### Project Objectives
-
-- Build a strong foundation in networking concepts and protocols.
-- Develop practical Cisco IOS configuration skills.
-- Understand switching, routing, and network infrastructure.
-- Implement network security and access control mechanisms.
-- Explore network automation and programmability.
-- Design and document realistic enterprise network scenarios.
+<p align="center">
+  <img src="https://img.shields.io/badge/Packet%20Tracer-Lab%20Environment-0D9488?style=flat-square&logo=cisco&logoColor=white" />
+  <img src="https://img.shields.io/badge/GNS3-Virtual%20Labs-64748B?style=flat-square&logo=gns3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Networking-Cisco%20IOS-049FD9?style=flat-square&logo=cisco&logoColor=white" />
+  <img src="https://img.shields.io/badge/Documentation-Markdown-334155?style=flat-square&logo=markdown&logoColor=white" />
+</p>
 
 ---
 
-## 02 — Learning Roadmap
+## Overview
 
-The learning path is organized around the six official domains of the Cisco CCNA 200-301 certification blueprint.
+This repository documents my practical learning journey toward the **Cisco CCNA 200-301 certification**.
 
-<div align="center">
+It combines theoretical networking concepts with hands-on configuration, troubleshooting, and documentation. Each lab is designed to reinforce a specific networking skill and build practical experience with Cisco technologies.
 
-<img src="assets/roadmap.svg" alt="CCNA Learning Roadmap" width="100%"/>
+The repository follows the six CCNA exam domains and contains **36 structured labs**, supported by configurations, topologies, notes, and command references.
 
-</div>
+## Repository Statistics
 
-| Domain | Exam Weight | Labs | Focus |
-|:---|:---:|:---:|:---|
-| 01. Network Fundamentals | 20% | 01–05 | Networking concepts, models, addressing and protocols |
-| 02. Network Access | 20% | 06–13 | Switching, VLANs, STP, EtherChannel and WLAN |
-| 03. IP Connectivity | 25% | 14–20 | Routing, static routes and OSPF |
-| 04. IP Services | 10% | 21–27 | DHCP, DNS, NAT, NTP, SNMP and QoS |
-| 05. Security Fundamentals | 15% | 28–32 | ACLs, secure access, AAA and VPN concepts |
-| 06. Automation & Programmability | 10% | 33–36 | Python, APIs, automation and SDN |
+| Category | Details |
+|---|---|
+| Certification | Cisco CCNA 200-301 |
+| Learning domains | 6 |
+| Planned labs | 36 |
+| Lab environments | Cisco Packet Tracer, GNS3 |
+| Main focus | Routing, switching, infrastructure, security |
+| Documentation | Configurations, topologies, troubleshooting notes |
 
-> **Note:** The roadmap follows the six-domain structure of the CCNA exam. Some labs cover supplementary and advanced technologies beyond the official examination objectives.
+## Learning Roadmap
 
----
+<p align="center">
+  <img src="assets/roadmap.svg" alt="CCNA Learning Roadmap" width="100%" />
+</p>
 
-## 03 — Lab Index
+## CCNA Curriculum
 
-A collection of 36 practical labs organized by networking domain.
+### 01 — Network Fundamentals
 
-Each lab is intended to include technical notes, topology diagrams, device configurations, verification commands, and a command reference.
+<details>
+<summary><strong>Labs 01–05 · Network Fundamentals</strong></summary>
 
-**Lab link placeholders are provided below and will be populated as the corresponding lab documentation is published.**
+| Lab | Topic | Lab Documentation |
+|---|---|---|
+| 01 | IPv4 Addressing & Subnetting | [Open Lab](#) |
+| 02 | IPv6 Addressing Fundamentals | [Open Lab](#) |
+| 03 | Cabling, Duplex & Interface Troubleshooting | [Open Lab](#) |
+| 04 | Switching Concepts — MAC Table and Network Domains | [Open Lab](#) |
+| 05 | TCP vs UDP and Wireshark Traffic Capture | [Open Lab](#) |
 
-### 01. Network Fundamentals
+</details>
 
-<sub>FOUNDATION · LABS 01–05</sub>
+### 02 — Network Access
 
-| ID | Topic / Technology | Lab Documentation |
-|:---:|:---|:---|
-| 01 | IPv4 Addressing & Subnetting | Add lab link |
-| 02 | IPv6 Addressing Fundamentals | Add lab link |
-| 03 | Cabling, Duplex & Interface Troubleshooting | Add lab link |
-| 04 | Ethernet Switching Concepts — MAC Tables, Collision & Broadcast Domains | Add lab link |
-| 05 | TCP vs UDP & Traffic Analysis with Wireshark | Add lab link |
+<details>
+<summary><strong>Labs 06–13 · Network Access</strong></summary>
 
-**Core concepts:** OSI and TCP/IP models, Ethernet, IPv4, IPv6, subnetting, transport protocols, and network troubleshooting.
+| Lab | Topic | Lab Documentation |
+|---|---|---|
+| 06 | VLANs & VLAN Trunking — 802.1Q | [Open Lab](#) |
+| 07 | Inter-VLAN Routing — Router-on-a-Stick | [Open Lab](#) |
+| 08 | Inter-VLAN Routing — Layer 3 Switch and SVI | [Open Lab](#) |
+| 09 | Spanning Tree Protocol — STP | [Open Lab](#) |
+| 10 | Rapid PVST+ / RSTP | [Open Lab](#) |
+| 11 | EtherChannel — LACP & PAgP | [Open Lab](#) |
+| 12 | Switch Port Security | [Open Lab](#) |
+| 13 | Wireless Fundamentals — WLC, SSID & WPA2 | [Open Lab](#) |
 
-### 02. Network Access
+</details>
 
-<sub>SWITCHING · LABS 06–13</sub>
+### 03 — IP Connectivity
 
-| ID | Topic / Technology | Lab Documentation |
-|:---:|:---|:---|
-| 06 | VLANs & VLAN Trunking — 802.1Q | Add lab link |
-| 07 | Inter-VLAN Routing — Router-on-a-Stick | Add lab link |
-| 08 | Inter-VLAN Routing — Layer 3 Switch & SVIs | Add lab link |
-| 09 | Spanning Tree Protocol — STP | Add lab link |
-| 10 | Rapid PVST+ / RSTP | Add lab link |
-| 11 | EtherChannel — LACP & PAgP | Add lab link |
-| 12 | Switch Port Security | Add lab link |
-| 13 | Wireless Networking — WLC, SSID & WPA2 | Add lab link |
+<details>
+<summary><strong>Labs 14–20 · IP Connectivity</strong></summary>
 
-**Core concepts:** VLAN segmentation, trunking, inter-VLAN communication, loop prevention, link aggregation, switch security, and wireless networking.
+| Lab | Topic | Lab Documentation |
+|---|---|---|
+| 14 | Static Routing | [Open Lab](#) |
+| 15 | Default & Floating Static Routes | [Open Lab](#) |
+| 16 | RIP — Legacy Routing Protocol | [Open Lab](#) |
+| 17 | OSPF — Single-Area Configuration | [Open Lab](#) |
+| 18 | OSPF — Multi-Area Configuration | [Open Lab](#) |
+| 19 | EIGRP — Routing Fundamentals | [Open Lab](#) |
+| 20 | First Hop Redundancy Protocols — HSRP, VRRP & GLBP | [Open Lab](#) |
 
-### 03. IP Connectivity
+</details>
 
-<sub>ROUTING · LABS 14–20</sub>
+### 04 — IP Services
 
-| ID | Topic / Technology | Lab Documentation |
-|:---:|:---|:---|
-| 14 | Static Routing | Add lab link |
-| 15 | Default Routing & Floating Static Routes | Add lab link |
-| 16 | RIP — Routing Information Protocol | Add lab link |
-| 17 | OSPF — Single-Area Configuration | Add lab link |
-| 18 | OSPF — Multi-Area Architecture | Add lab link |
-| 19 | EIGRP — Enhanced Interior Gateway Routing Protocol | Add lab link |
-| 20 | First Hop Redundancy — HSRP / VRRP / GLBP | Add lab link |
+<details>
+<summary><strong>Labs 21–27 · IP Services</strong></summary>
 
-**Core concepts:** Routing tables, static routing, next-hop selection, OSPF, route verification, and troubleshooting.
+| Lab | Topic | Lab Documentation |
+|---|---|---|
+| 21 | DHCP — DORA, Pools & DHCP Relay | [Open Lab](#) |
+| 22 | DHCPv6 & SLAAC | [Open Lab](#) |
+| 23 | DNS Fundamentals | [Open Lab](#) |
+| 24 | NAT & PAT Configuration | [Open Lab](#) |
+| 25 | Network Time Protocol — NTP | [Open Lab](#) |
+| 26 | SNMP & Syslog | [Open Lab](#) |
+| 27 | Quality of Service — QoS Fundamentals | [Open Lab](#) |
 
-**Supplementary topics:** RIP, EIGRP, multi-area OSPF, and FHRP provide additional routing and enterprise networking knowledge beyond the core CCNA objectives.
+</details>
 
-### 04. IP Services
+### 05 — Security Fundamentals
 
-<sub>NETWORK SERVICES · LABS 21–27</sub>
+<details>
+<summary><strong>Labs 28–32 · Security Fundamentals</strong></summary>
 
-| ID | Topic / Technology | Lab Documentation |
-|:---:|:---|:---|
-| 21 | DHCP — DORA Process & DHCP Relay | Add lab link |
-| 22 | DHCPv6 & SLAAC | Add lab link |
-| 23 | DNS — Domain Name System | Add lab link |
-| 24 | NAT / PAT — Network Address Translation | Add lab link |
-| 25 | NTP — Network Time Protocol | Add lab link |
-| 26 | SNMP & Syslog — Network Monitoring | Add lab link |
-| 27 | QoS — Quality of Service | Add lab link |
+| Lab | Topic | Lab Documentation |
+|---|---|---|
+| 28 | Standard & Extended Access Control Lists | [Open Lab](#) |
+| 29 | Secure Remote Access — SSH & Telnet | [Open Lab](#) |
+| 30 | AAA — RADIUS & TACACS+ | [Open Lab](#) |
+| 31 | Site-to-Site VPN — IPsec | [Open Lab](#) |
+| 32 | GRE Tunneling | [Open Lab](#) |
 
-**Core concepts:** Address assignment, name resolution, address translation, time synchronization, network monitoring, and traffic prioritization.
+</details>
 
-### 05. Security Fundamentals
+### 06 — Automation & Programmability
 
-<sub>NETWORK SECURITY · LABS 28–32</sub>
+<details>
+<summary><strong>Labs 33–36 · Automation & Programmability</strong></summary>
 
-| ID | Topic / Technology | Lab Documentation |
-|:---:|:---|:---|
-| 28 | Standard & Extended Access Control Lists | Add lab link |
-| 29 | SSH & Secure Remote Device Access | Add lab link |
-| 30 | AAA — RADIUS & TACACS+ | Add lab link |
-| 31 | Site-to-Site VPN — IPsec | Add lab link |
-| 32 | GRE Tunneling | Add lab link |
+| Lab | Topic | Lab Documentation |
+|---|---|---|
+| 33 | Python Network Automation — Netmiko | [Open Lab](#) |
+| 34 | Ansible Network Configuration Management | [Open Lab](#) |
+| 35 | REST APIs, RESTCONF & NETCONF | [Open Lab](#) |
+| 36 | SDN Concepts — Cisco DNA Center & APIC-EM | [Open Lab](#) |
 
-**Core concepts:** Access control, traffic filtering, secure device management, authentication, and VPN fundamentals.
+</details>
 
-**Supplementary topics:** Detailed AAA implementations and GRE tunneling extend the security and WAN knowledge developed through the CCNA curriculum.
-
-### 06. Automation & Programmability
-
-<sub>NETWORK AUTOMATION · LABS 33–36</sub>
-
-| ID | Topic / Technology | Lab Documentation |
-|:---:|:---|:---|
-| 33 | Network Automation with Python & Netmiko | Add lab link |
-| 34 | Ansible for Network Configuration Management | Add lab link |
-| 35 | REST APIs / RESTCONF / NETCONF | Add lab link |
-| 36 | SDN & Controller-Based Networking | Add lab link |
-
-**Core concepts:** Network programmability, APIs, JSON, controller-based architecture, and network automation.
-
-**Supplementary tools:** Ansible and Netmiko provide additional practical automation experience.
+> **Note:** The curriculum includes supplementary technologies and legacy concepts for broader networking knowledge. Always check the current Cisco exam blueprint when prioritizing certification preparation.
 
 ---
 
-## 04 — Learning Progress
+## Practical Projects
 
-Progress is tracked through completed and documented labs.
+In addition to the individual CCNA labs, this repository can serve as a foundation for larger infrastructure scenarios.
 
-| Metric | Progress |
-|:---|:---:|
-| Total Labs | 36 |
-| Completed | Update as labs are verified |
-| In Progress | Update regularly |
-| Planned | Remaining labs |
+| Project | Description | Documentation |
+|---|---|---|
+| Campus Network | Multi-VLAN campus infrastructure with routing, switching, DHCP, ACLs and redundancy | [View Project](#) |
+| Enterprise Branch Network | Multi-site network design with centralized services and inter-branch connectivity | [View Project](#) |
+| Network Security | Infrastructure hardening, segmentation and access control | [View Project](#) |
 
-**Lab status definitions:**
+*Project links will be added as the documentation becomes available.*
 
-- `COMPLETED` — Configuration, verification, and documentation are finished.
-- `IN PROGRESS` — Lab development or testing is ongoing.
-- `PLANNED` — Lab is scheduled but not yet completed.
+## Lab Documentation Structure
 
-> Progress should reflect verified work, not simply completed reading or configuration attempts.
-
----
-
-## 05 — Lab Documentation Standard
-
-Each lab follows a consistent technical documentation structure.
+Each lab should follow a consistent structure to make the repository easy to navigate and reproduce.
 
 ```text
-labXX/
+CCNA-Learning-Path/
 │
-├── README.md
+├── assets/
+│   ├── banner.svg
+│   └── roadmap.svg
 │
-├── notes.md
+├── labs/
+│   ├── lab01-ipv4-subnetting/
+│   ├── lab02-ipv6-fundamentals/
+│   ├── lab03-interface-troubleshooting/
+│   └── ...
 │
-├── topology/
-│   └── topology.pkt
+├── projects/
+│   ├── campus-network/
+│   ├── enterprise-branch-network/
+│   └── network-security/
 │
-├── configs/
-│   ├── R1.cfg
-│   └── SW1.cfg
-│
-├── screenshots/
-│   ├── topology.png
-│   └── verification.png
-│
-└── cheatsheet.md
+└── README.md
 ```
 
-### Documentation Requirements
+### Recommended Lab Contents
 
-| Section | Description |
-|:---|:---|
-| Objective | Learning goals and expected outcomes |
-| Scenario | Realistic networking problem or requirement |
-| Topology | Logical and physical network design |
-| IP Addressing | Subnets, interfaces, and addressing table |
-| Configuration | Cisco IOS commands and explanations |
-| Verification | Relevant `show` commands and connectivity tests |
-| Troubleshooting | Identified issues and their resolutions |
-| Results | Screenshots and successful test evidence |
-| Key Takeaways | Technical conclusions and lessons learned |
+```text
+labXX-topic-name/
+│
+├── README.md
+├── topology/
+│   └── topology.png
+├── configs/
+│   └── device-configs.txt
+├── screenshots/
+└── notes/
+    └── commands.md
+```
 
----
+Each lab should include:
 
-## 06 — Enterprise Projects
+- **Objective:** What the lab is designed to teach.
+- **Topology:** Network diagram and device connections.
+- **Addressing:** IP addressing and subnet allocation.
+- **Configuration:** Complete device configurations.
+- **Verification:** Commands and expected results.
+- **Troubleshooting:** Problems encountered and solutions.
+- **Key Takeaways:** Important concepts and commands.
 
-Beyond individual certification labs, this repository will also include integrated networking projects demonstrating practical enterprise infrastructure design.
+## Technologies & Tools
 
-| Project | Description | Status |
-|:---|:---|:---:|
-| Campus Network | VLAN segmentation, multilayer switching, OSPF, STP, DHCP and ACLs | Planned |
-| Enterprise Branch Network | HQ and branch connectivity, routing, WAN and redundancy | Planned |
-| Enterprise Network Security | Network segmentation, access control, monitoring and security | Planned |
+<p>
+  <img src="https://img.shields.io/badge/Cisco-IOS-049FD9?style=flat-square&logo=cisco&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cisco-Packet%20Tracer-0D9488?style=flat-square&logo=cisco&logoColor=white" />
+  <img src="https://img.shields.io/badge/GNS3-Network%20Emulation-64748B?style=flat-square&logo=gns3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Wireshark-Packet%20Analysis-1679A7?style=flat-square&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-Automation-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ansible-Automation-EE0000?style=flat-square&logo=ansible&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-Version%20Control-F05032?style=flat-square&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-Documentation-181717?style=flat-square&logo=github&logoColor=white" />
+</p>
 
-Each project will include its own requirements, topology, addressing plan, configurations, verification procedures, and technical documentation.
+## Learning Objectives
 
----
+By completing this learning path, I aim to:
 
-## 07 — Tools & Technologies
+- Understand networking fundamentals and TCP/IP communication.
+- Configure and troubleshoot Cisco switching technologies.
+- Implement IPv4 and IPv6 routing.
+- Configure common network services.
+- Apply network security and access-control principles.
+- Explore network automation and programmability.
+- Design and document practical enterprise network infrastructures.
 
-### Network Simulation & Analysis
+## References
 
-- Cisco Packet Tracer
-- GNS3
-- Wireshark
-
-### Networking Technologies
-
-- Cisco IOS
-- Ethernet and TCP/IP
-- IPv4 and IPv6
-- VLANs and 802.1Q
-- STP / RSTP
-- EtherChannel
-- Static Routing and OSPF
-- DHCP, DNS and NAT
-- ACLs and VPN concepts
-
-### Automation & Programmability
-
-- Python
-- Netmiko
-- Ansible
-- REST APIs
-- JSON
-- NETCONF / RESTCONF
-
----
-
-## 08 — Learning Resources
-
-- [Cisco Networking Academy](https://www.netacad.com/)
-- [Cisco Skills for All](https://skillsforall.com/)
 - [Cisco CCNA Certification](https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html)
-- [Cisco Packet Tracer](https://www.netacad.com/cisco-packet-tracer)
+- [Cisco Networking Academy](https://www.netacad.com/)
 - [Cisco Configuration Guides](https://www.cisco.com/c/en/us/support/index.html)
+- [RFC Editor](https://www.rfc-editor.org/)
+- [Wireshark Documentation](https://www.wireshark.org/docs/)
 
 ---
 
-## 09 — Project Disclaimer
+<p align="center">
+  <strong>Learn. Configure. Verify. Troubleshoot. Document.</strong>
+</p>
 
-This repository is an independent educational project created for personal learning, practical experimentation, and professional development.
-
-Cisco, Cisco IOS, and CCNA are trademarks of Cisco Systems, Inc. This repository is not affiliated with, endorsed by, or sponsored by Cisco.
-
-All network configurations and simulations are intended for educational purposes.
-
----
-
-<div align="center">
-
-**CCNA LEARNING PATH**
-
-*Understand. Configure. Verify. Troubleshoot.*
-
-Maintained by **A-straya**
-
-[GitHub Profile](https://github.com/A-straya) · [Repository](https://github.com/A-straya/CCNA-Learning-Path)
-
-</div>
-📡 Personal study repo · Cisco 200-301 CCNA · not affiliated with Cisco Systems
-Maintained by **A-straya**
-
-<div align="center">
+<p align="center">
+  <sub>Maintained by <a href="https://github.com/A-straya">A-straya</a> · Networking & Systems</sub>
+</p>
 
 ### ⭐ If you enjoy networking, feel free to explore the labs and follow my learning journey.
 
