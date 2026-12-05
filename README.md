@@ -58,9 +58,9 @@ The repository follows the six CCNA exam domains and contains **36 structured la
 
 | Lab | Topic | Lab Documentation |
 |---|---|---|
-| 01 | IPv4 Addressing & Subnetting | [Open Lab](#) |
-| 02 | IPv6 Addressing Fundamentals | [Open Lab](#) |
-| 03 | Cabling, Duplex & Interface Troubleshooting | [Open Lab](#) |
+| 01 | IPv4 Addressing & Subnetting | [Open Lab](https://github.com/A-straya/CCNA-Lab-01-IPAdressing-SubnettingIPV4) |
+| 02 | IPv6 Addressing Fundamentals | [Open Lab](CCNA-Lab-02-IPv6-addressing-fundamentals) |
+| 03 | Cabling, Duplex & Interface Troubleshooting | [Open Lab](CCNA-Lab-03-Cabling-duplex-interface-troubleshooting) |
 | 04 | Switching Concepts — MAC Table and Network Domains | [Open Lab](https://github.com/A-straya/CCNA-Lab-04-Switching-Concepts-MAC-Address-Table-Domains) |
 | 05 | TCP vs UDP and Wireshark Traffic Capture | [Open Lab](#) |
 
