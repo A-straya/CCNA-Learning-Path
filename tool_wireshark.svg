@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="30" viewBox="0 0 176 30" role="img" aria-label="CAPTURE: WIRESHARK" font-family="'JetBrains Mono','Fira Code','Cascadia Mono',Consolas,'Courier New',monospace">
+<title>CAPTURE: WIRESHARK</title>
+<defs>
+<linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#8fb7d9" stop-opacity=".25"/><stop offset=".5" stop-color="#bfe3ff" stop-opacity=".9"/><stop offset="1" stop-color="#c9b8ff" stop-opacity=".25"/></linearGradient>
+<linearGradient id="h" x1="0" x2="1"><stop offset="0" stop-color="#bfe3ff" stop-opacity="0"/><stop offset=".5" stop-color="#bfe3ff" stop-opacity=".8"/><stop offset="1" stop-color="#bfe3ff" stop-opacity="0"/></linearGradient>
+<radialGradient id="r" cx="50%" cy="100%" r="80%"><stop offset="0" stop-color="#bfe3ff" stop-opacity=".22"/><stop offset="1" stop-color="#bfe3ff" stop-opacity="0"/></radialGradient>
+<pattern id="s" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#bfe3ff" opacity=".08"/><animateTransform attributeName="patternTransform" type="translate" from="0 0" to="0 4" dur="1.2s" repeatCount="indefinite"/></pattern>
+<filter id="g" x="-50%" y="-80%" width="200%" height="260%"><feGaussianBlur stdDeviation="1.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="c"><rect width="176" height="30" rx="4"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect width="176" height="30" fill="#000"/>
+<rect x="80" width="96" height="30" fill="url(#r)"/>
+<rect width="176" height="30" fill="url(#s)"/>
+<rect x="80" y="5" width="1" height="20" fill="url(#h)" opacity=".7"/>
+<rect x="0" y="0" width="176" height="1" fill="url(#h)"/><rect x="0" y="29" width="176" height="1" fill="url(#h)"/>
+</g>
+<rect x=".5" y=".5" width="175" height="29" rx="4" fill="none" stroke="url(#b)" stroke-width="1"/>
+<text x="12" y="19" font-size="9.5" letter-spacing="1.8" fill="#8fb7d9" fill-opacity=".9">CAPTURE</text>
+
+<text x="92" y="19.5" font-size="10.5" font-weight="bold" letter-spacing="1" fill="#bfe3ff" filter="url(#g)">WIRESHARK</text>
+</svg>

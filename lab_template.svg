@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="214" viewBox="0 0 900 214" font-family="'JetBrains Mono','Fira Code','Cascadia Mono',Consolas,'Courier New',monospace" role="img" aria-label="Every lab follows seven steps: objective, topology, addressing, config, verify, troubleshoot, takeaways.">
+<title>Every lab follows seven steps: objective, topology, addressing, config, verify, troubleshoot, takeaways.</title>
+<defs>
+<linearGradient id="bd" x1="0" x2="1"><stop offset="0" stop-color="#8fb7d9" stop-opacity=".3"/><stop offset=".5" stop-color="#bfe3ff" stop-opacity=".95"/><stop offset="1" stop-color="#c9b8ff" stop-opacity=".3"/></linearGradient>
+<linearGradient id="hl" x1="0" x2="1"><stop offset="0" stop-color="#bfe3ff" stop-opacity="0"/><stop offset=".5" stop-color="#bfe3ff" stop-opacity=".5"/><stop offset="1" stop-color="#bfe3ff" stop-opacity="0"/></linearGradient>
+<radialGradient id="vg" cx="50%" cy="45%" r="75%"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".8"/></radialGradient>
+<radialGradient id="gl" cx="50%" cy="100%" r="80%"><stop offset="0" stop-color="#c9b8ff" stop-opacity=".15"/><stop offset="1" stop-color="#c9b8ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="gl2" cx="100%" cy="0%" r="70%"><stop offset="0" stop-color="#4aa3ff" stop-opacity=".14"/><stop offset="1" stop-color="#4aa3ff" stop-opacity="0"/></radialGradient>
+<pattern id="sc" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#bfe3ff" opacity=".07"/><animateTransform attributeName="patternTransform" type="translate" from="0 0" to="0 4" dur="1.2s" repeatCount="indefinite"/></pattern>
+<filter id="g" x="-10%" y="-60%" width="120%" height="220%"><feGaussianBlur stdDeviation="1.7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="rc"><rect width="900" height="214" rx="10"/></clipPath>
+</defs>
+<g clip-path="url(#rc)">
+<rect width="900" height="214" fill="#000"/><rect width="900" height="214" fill="url(#gl)"/><rect width="900" height="214" fill="url(#gl2)"/>
+<circle cx="58" cy="34" r="3" fill="#a6f0cf" filter="url(#g)"><animate attributeName="opacity" values="1;.1;1" dur="2.4s" repeatCount="indefinite"/></circle>
+<text x="70" y="38" font-size="10.5" letter-spacing="4" fill="#bfe3ff" filter="url(#g)">LAB FORMAT</text>
+<text x="55" y="76" font-size="20" font-weight="bold" letter-spacing="2" fill="#e6f1ff" filter="url(#g)">EVERY LAB. THE SAME SEVEN STEPS.</text>
+<rect x="55" y="90" width="790" height="1" fill="url(#hl)"/>
+<line x1="75" y1="132" x2="825" y2="132" stroke="#8fb7d9" stroke-opacity=".3" stroke-dasharray="2 5"/>
+<circle cx="75.0" cy="132" r="15" fill="#000" stroke="#bfe3ff" filter="url(#g)"/><text x="75.0" y="136.5" font-size="12" font-weight="bold" fill="#bfe3ff" text-anchor="middle">1</text>
+<text x="75.0" y="170" font-size="9" font-weight="bold" letter-spacing="1" fill="#bfe3ff" text-anchor="middle">OBJECTIVE</text>
+<text x="75.0" y="186" font-size="8" fill="#e6f1ff" fill-opacity=".6" text-anchor="middle">what it teaches</text>
+<circle cx="200.0" cy="132" r="15" fill="#000" stroke="#4aa3ff" filter="url(#g)"/><text x="200.0" y="136.5" font-size="12" font-weight="bold" fill="#4aa3ff" text-anchor="middle">2</text>
+<text x="200.0" y="170" font-size="9" font-weight="bold" letter-spacing="1" fill="#4aa3ff" text-anchor="middle">TOPOLOGY</text>
+<text x="200.0" y="186" font-size="8" fill="#e6f1ff" fill-opacity=".6" text-anchor="middle">diagram + devices</text>
+<circle cx="325.0" cy="132" r="15" fill="#000" stroke="#c9b8ff" filter="url(#g)"/><text x="325.0" y="136.5" font-size="12" font-weight="bold" fill="#c9b8ff" text-anchor="middle">3</text>
+<text x="325.0" y="170" font-size="9" font-weight="bold" letter-spacing="1" fill="#c9b8ff" text-anchor="middle">ADDRESSING</text>
+<text x="325.0" y="186" font-size="8" fill="#e6f1ff" fill-opacity=".6" text-anchor="middle">IPs and subnets</text>
+<circle cx="450.0" cy="132" r="15" fill="#000" stroke="#a6f0cf" filter="url(#g)"/><text x="450.0" y="136.5" font-size="12" font-weight="bold" fill="#a6f0cf" text-anchor="middle">4</text>
+<text x="450.0" y="170" font-size="9" font-weight="bold" letter-spacing="1" fill="#a6f0cf" text-anchor="middle">CONFIG</text>
+<text x="450.0" y="186" font-size="8" fill="#e6f1ff" fill-opacity=".6" text-anchor="middle">full device configs</text>
+<circle cx="575.0" cy="132" r="15" fill="#000" stroke="#bfe3ff" filter="url(#g)"/><text x="575.0" y="136.5" font-size="12" font-weight="bold" fill="#bfe3ff" text-anchor="middle">5</text>
+<text x="575.0" y="170" font-size="9" font-weight="bold" letter-spacing="1" fill="#bfe3ff" text-anchor="middle">VERIFY</text>
+<text x="575.0" y="186" font-size="8" fill="#e6f1ff" fill-opacity=".6" text-anchor="middle">show commands + proof</text>
+<circle cx="700.0" cy="132" r="15" fill="#000" stroke="#4aa3ff" filter="url(#g)"/><text x="700.0" y="136.5" font-size="12" font-weight="bold" fill="#4aa3ff" text-anchor="middle">6</text>
+<text x="700.0" y="170" font-size="9" font-weight="bold" letter-spacing="1" fill="#4aa3ff" text-anchor="middle">TROUBLESHOOT</text>
+<text x="700.0" y="186" font-size="8" fill="#e6f1ff" fill-opacity=".6" text-anchor="middle">what broke. how fixed.</text>
+<circle cx="825.0" cy="132" r="15" fill="#000" stroke="#c9b8ff" filter="url(#g)"/><text x="825.0" y="136.5" font-size="12" font-weight="bold" fill="#c9b8ff" text-anchor="middle">7</text>
+<text x="825.0" y="170" font-size="9" font-weight="bold" letter-spacing="1" fill="#c9b8ff" text-anchor="middle">TAKEAWAYS</text>
+<text x="825.0" y="186" font-size="8" fill="#e6f1ff" fill-opacity=".6" text-anchor="middle">commands to remember</text>
+<circle cy="132" r="3.4" fill="#fff" filter="url(#g)"><animate attributeName="cx" values="75;825;825" keyTimes="0;.85;1" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.85;.88;1" dur="7s" repeatCount="indefinite"/></circle>
+<rect width="900" height="214" fill="url(#sc)"/><rect width="900" height="214" fill="url(#vg)"/></g>
+<rect x=".5" y=".5" width="899" height="213" rx="10" fill="none" stroke="url(#bd)"/>
+</svg>

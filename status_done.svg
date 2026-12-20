@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="70" height="24" viewBox="0 0 70 24" font-family="'JetBrains Mono','Fira Code','Cascadia Mono',Consolas,'Courier New',monospace" role="img" aria-label="DONE">
+<title>DONE</title>
+<defs><filter id="g" x="-50%" y="-80%" width="200%" height="260%"><feGaussianBlur stdDeviation="1.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><clipPath id="c"><rect width="70" height="24" rx="4"/></clipPath>
+<pattern id="s" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#bfe3ff" opacity=".08"/></pattern></defs>
+<g clip-path="url(#c)"><rect width="70" height="24" fill="#000"/><rect width="70" height="24" fill="#a6f0cf" fill-opacity=".1"/><rect width="70" height="24" fill="url(#s)"/></g>
+<rect x=".5" y=".5" width="69" height="23" rx="4" fill="none" stroke="#a6f0cf" stroke-opacity=".6"/>
+<circle cx="13" cy="12" r="3" fill="#a6f0cf" filter="url(#g)"></circle><text x="24" y="16" font-size="9.5" font-weight="bold" letter-spacing="1.5" fill="#a6f0cf" filter="url(#g)">DONE</text></svg>
