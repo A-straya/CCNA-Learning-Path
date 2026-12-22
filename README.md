@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <strong>A hands-on Cisco networking path. 24 labs and 4 projects, built in 28 days.</strong>
+  <strong>A hands-on Cisco networking path. 24 labs and 4 projects, built in 28 days.by Aya Hathout</strong>
 </p>
 
 <p align="center">
